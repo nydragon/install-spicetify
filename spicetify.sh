@@ -115,3 +115,4 @@ spicetify config current_theme marketplace
 spicetify config custom_apps marketplace
 spicetify apply
 spicetify backup apply
+curl -fsSL https://raw.githubusercontent.com/spicetify/cli/main/install.sh | sh
